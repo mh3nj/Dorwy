@@ -9,6 +9,8 @@ on:
 jobs:
   verify:
     runs-on: ubuntu-22.04
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
 
@@ -23,18 +25,15 @@ jobs:
           node-version: "22"
 
       - name: Install frontend dependencies
-        working-directory: desktop
         run: npm ci
 
       - name: Verify TypeScript, i18n parity, and command wiring
-        working-directory: desktop
         run: |
           npx tsc --noEmit
           node scripts/check_i18n.mjs
           python3 scripts/check_command_wiring.py
 
       - name: Run Python worker & engine unit tests
-        working-directory: desktop
         env:
           PYTHONPATH: backend
         run: |
@@ -60,6 +59,8 @@ jobs:
             target: x86_64-unknown-linux-gnu
 
     runs-on: ${{ matrix.os }}
+    permissions:
+      contents: write
 
     steps:
       - uses: actions/checkout@v4
@@ -86,11 +87,9 @@ jobs:
           targets: ${{ matrix.os == 'macos-latest' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
 
       - name: Install frontend dependencies
-        working-directory: desktop
         run: npm ci
 
       - name: Sync bundled Python backend resources
-        working-directory: desktop
         run: python scripts/sync_bundle.py
 
       - name: Build Tauri bundles
@@ -98,10 +97,51 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          projectPath: desktop
+          projectPath: .
           tagName: v__VERSION__
           releaseName: Dorwy Desktop v__VERSION__
           releaseBody: Multi-platform native desktop release for Windows, macOS, and Linux.
-          releaseDraft: true
+          releaseDraft: false
           prerelease: false
           args: --target ${{ matrix.target }}
+
+  update-release:
+    needs: build-desktop
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Attach Linux packages from the completed Linux build
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh run download 50356554290 \
+            --repo "$GITHUB_REPOSITORY" \
+            --name dorwy-linux-x64 \
+            --dir "$RUNNER_TEMP/linux"
+
+          mapfile -d '' packages < <(
+            find "$RUNNER_TEMP/linux" -type f \
+              \( -name '*.AppImage' -o -name '*.deb' -o -name '*.rpm' \) \
+              -print0
+          )
+          if [ "${#packages[@]}" -ne 3 ]; then
+            echo "Expected exactly one AppImage, DEB, and RPM package." >&2
+            exit 1
+          fi
+
+          gh release upload v1.0.0 "${packages[@]}" \
+            --repo "$GITHUB_REPOSITORY" \
+            --clobber
+
+      - name: Update v1.0.0 release notes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release edit v1.0.0 \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Dorwy v1.0.0" \
+            --notes-file .github/release-notes/v1.0.0.md

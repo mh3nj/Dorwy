@@ -227,5 +227,10 @@ export const KO_COMPONENTS_B: Record<string, string> = {
   "e.g. Reading, Focus, Browsing": "예: 읽기, 집중, 탐색",
   "Sidebar open": "사이드바 열림",
   "Sidebar collapsed": "사이드바 접힘",
+  "Drag sidebar edge to resize": "크기를 조절하려면 사이드바 가장자리를 드래그하세요",
+  "Home charts": "홈 차트",
+  "Media by type": "유형별 미디어",
+  "Media type distribution": "미디어 유형 분포",
+  "No media types yet": "아직 미디어 유형이 없습니다",
   "Save workspace": "작업 공간 저장",
 };

@@ -57,7 +57,7 @@ export function AboutView({ onNavigate }: AboutViewProps) {
         <div className="about-hero-top">
           <DorwyWordmark height={42} brandColor="signature" />
           <div className="about-version-meta tabular-nums">
-            <span>v{versionInfo?.application_version ?? "0.1.0"}</span>
+            <span>v{versionInfo?.application_version ?? "1.0.0"}</span>
             <span aria-hidden="true">·</span>
             <span>{t("Schema v{version}", { version: versionInfo?.database_version ?? 13 })}</span>
           </div>

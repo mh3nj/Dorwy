@@ -574,6 +574,13 @@ export const KO_VIEWS_B: Record<string, string> = {
   "Includes the complete 17-family, 34-variant Mh3nj palette collection adapted directly from VS Code tokens, plus full 7-language RTL and LTR typography.":
     "VS Code 토큰에서 직접 변환한 17개 패밀리·34종 Mh3nj 팔레트 컬렉션과 7개 언어 RTL/LTR 타이포그래피를 포함합니다.",
   "Browse Mh3nj Themes": "Mh3nj 테마 둘러보기",
+  "Developed by Mohsen Jafari (mh3n.com) from Dahgan (dahgan.com), with help of Parsegan (parsegan.com).":
+    "Dahgan (dahgan.com)의 Mohsen Jafari (mh3n.com)가 개발하고 Parsegan (parsegan.com)의 도움을 받았습니다.",
+  "Source & Feedback": "출처 및 피드백",
+  "Latest version of Dorwy: https://github.com/mh3nj/dorwy (desktop).":
+    "Dorwy 최신 버전: https://github.com/mh3nj/dorwy (데스크톱).",
+  "If you have any issues or suggestions, report via report@mh3n.com or send via GitHub issues.":
+    "문제나 제안이 있으면 report@mh3n.com으로 이메일을 보내거나 GitHub Issues에 등록해 주세요.",
 
   // Semantic Search, Watcher Sync, Enrichment & Encrypted Snapshots
   "All matching fields are locked ({count} skipped).":

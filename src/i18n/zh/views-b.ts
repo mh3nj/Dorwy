@@ -574,6 +574,13 @@ export const ZH_VIEWS_B: Record<string, string> = {
   "Includes the complete 17-family, 34-variant Mh3nj palette collection adapted directly from VS Code tokens, plus full 7-language RTL and LTR typography.":
     "完整收录源自 VS Code 语义令牌的 17 色系 34 款 Mh3nj 主题配色，并支持 7 种语言的 RTL 与 LTR 精密排版。",
   "Browse Mh3nj Themes": "浏览 Mh3nj 主题",
+  "Developed by Mohsen Jafari (mh3n.com) from Dahgan (dahgan.com), with help of Parsegan (parsegan.com).":
+    "由 Dahgan (dahgan.com) 的 Mohsen Jafari (mh3n.com) 开发，并得到 Parsegan (parsegan.com) 的协助。",
+  "Source & Feedback": "来源与反馈",
+  "Latest version of Dorwy: https://github.com/mh3nj/dorwy (desktop).":
+    "Dorwy 最新版本：https://github.com/mh3nj/dorwy（桌面版）。",
+  "If you have any issues or suggestions, report via report@mh3n.com or send via GitHub issues.":
+    "如有问题或建议，请发送邮件至 report@mh3n.com，或在 GitHub Issues 中反馈。",
 
   // Semantic Search, Watcher Sync, Enrichment & Encrypted Snapshots
   "All matching fields are locked ({count} skipped).":

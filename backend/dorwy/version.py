@@ -8,4 +8,4 @@ circular import: `diagnostics/service.py` itself imports
 One dependency-free constant, imported wherever it's needed.
 """
 
-DORWY_VERSION = "0.1.0"
+DORWY_VERSION = "1.0.0"
