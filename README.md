@@ -21,14 +21,20 @@ Requirements:
 - Python 3.11+
 
 ```bash
-git clone https://github.com/<org>/dorwy.git
-cd dorwy
+git clone https://github.com/mh3nj/Dorwy.git
+cd Dorwy
 
 npm install
-pip install -r requirements.txt
+pip install -r backend/requirements.txt
+python scripts/sync_bundle.py
 
 npx tauri dev
 ```
+
+`sync_bundle.py` stages `backend/` and `themes/` into `src-tauri/resources/`
+before Tauri builds. `tauri.conf.json` runs it automatically on `tauri build`,
+but not on `tauri dev`, so run it once after cloning and again after changes to
+those directories.
 
 Production builds:
 
@@ -39,7 +45,7 @@ npx tauri build   # .msi / .exe on Windows, .dmg on macOS, .deb/.AppImage on Lin
 The web preview runs against the Express proxy instead of the Tauri shell:
 
 ```bash
-npm run dev:web
+npm run dev
 ```
 
 First launch creates a library database under `$APPDATA/dorwy/libraries/`. Nothing

@@ -22,9 +22,10 @@ Requirements:
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/<org>/dorwy.git
-cd dorwy
+git clone https://github.com/mh3nj/Dorwy.git
+cd Dorwy
 npm install
+pip install -r backend/requirements.txt
 ```
 
 The repository is a single npm project with no workspaces.
