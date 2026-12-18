@@ -1,0 +1,130 @@
+/**
+ * Design tokens, Dorwy
+ * ======================
+ * Derived directly from the two supplied logo marks:
+ *   light logo -> #2563EB (field) / #FFFFFF (mark) / #E5E7EB (accent block)
+ *   dark  logo -> #0F172A (field) / #FFFFFF (mark) / #E2E8F0 (accent block)
+ *
+ * Everything else in this file is built outward from those four
+ * numbers rather than picked freehand, so the app and the brand mark
+ * always agree with each other.
+ *
+ * Per Part 4 of the spec: no glassmorphism, no neumorphism, no
+ * gradients, no oversized radii, this is a calm, quiet, desktop-first
+ * tool, not a marketing site. Fonts are the platform's own UI stack on
+ * purpose: Dorwy is fully offline, so it never reaches out to fetch a
+ * webfont just to render its own interface.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* ---- Brand ---- */
+  --color-accent: #2563eb;
+  --color-accent-strong: #1d4ed8;
+  --color-accent-soft: rgb(37 99 235 / 10%);
+  --color-accent-contrast: #ffffff;
+
+  /* ---- Surfaces ---- */
+  --color-bg: #ffffff;
+  --color-bg-sidebar: #f8fafc;
+  --color-bg-elevated: #f1f5f9;
+  --color-bg-hover: #eef2f7;
+  --color-border: #e5e7eb;
+  --color-border-strong: #d7dbe1;
+
+  /* ---- Text ---- */
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #64748b;
+  --color-text-tertiary: #94a3b8;
+  --color-text-on-accent: #ffffff;
+
+  /* ---- Status ---- */
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+  --color-favorite: #e11d48;
+
+  /* ---- Typography ---- */
+  --font-display: "Fraunces", "Plus Jakarta Sans", "Vazirmatn", "Noto Sans Arabic", Georgia, serif;
+  --font-ui: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", Consolas, monospace;
+
+  --text-xs: 0.75rem;    /* 12px, captions, meta */
+  --text-sm: 0.8125rem;  /* 13px, secondary UI text */
+  --text-base: 0.9375rem;/* 15px, default body/UI text */
+  --text-md: 1.0625rem;  /* 17px, section titles */
+  --text-lg: 1.375rem;   /* 22px, page titles */
+  --text-xl: 1.75rem;    /* 28px, media titles */
+  --text-2xl: 2.25rem;   /* 36px, hero/large numerals */
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+
+  /* ---- Spacing (4px base unit) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* ---- Radius, restrained on purpose, no "huge rounded bubbles" ---- */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 999px;
+
+  /* ---- Elevation, used sparingly, only for floating/overlay UI ---- */
+  --shadow-sm: 0 1px 2px rgb(15 23 42 / 6%);
+  --shadow-md: 0 8px 24px rgb(15 23 42 / 10%);
+
+  /* ---- Motion ---- */
+  --transition-fast: 130ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-base: 200ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ---- Layout ---- */
+  --sidebar-width: 248px;
+  --sidebar-width-collapsed: 64px;
+  --topbar-height: 52px;
+  --statusbar-height: 28px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Brand blue is lifted one step (blue-600 -> blue-500) so it stays
+     vivid against the dark navy field instead of going muddy. */
+  --color-accent: #3b82f6;
+  --color-accent-strong: #60a5fa;
+  --color-accent-soft: rgb(59 130 246 / 16%);
+  --color-accent-contrast: #ffffff;
+
+  --color-bg: #0f172a;
+  --color-bg-sidebar: #10192c;
+  --color-bg-elevated: #182339;
+  --color-bg-hover: #1c2942;
+  --color-border: #1e293b;
+  --color-border-strong: #2a3b56;
+
+  --color-text-primary: #e2e8f0;
+  --color-text-secondary: #94a3b8;
+  --color-text-tertiary: #64748b;
+  --color-text-on-accent: #ffffff;
+
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #f87171;
+  --color-favorite: #fb7185;
+
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 30%);
+  --shadow-md: 0 8px 28px rgb(0 0 0 / 45%);
+}

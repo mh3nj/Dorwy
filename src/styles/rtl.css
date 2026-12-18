@@ -1,0 +1,157 @@
+/* ---------------------------------------------------------------------
+   Right-to-left layout.
+   The whole shell flips with `direction: rtl`; only physical offsets
+   that CSS authors hard-coded (left/right margins, one-sided borders)
+   need an explicit mirror here.
+--------------------------------------------------------------------- */
+
+[dir="rtl"] body {
+  font-family: "Vazirmatn", "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  letter-spacing: 0;
+}
+
+[dir="rtl"] .sidebar {
+  border-right: none;
+  border-left: 1px solid var(--color-border);
+}
+
+[dir="rtl"] .topbar-title {
+  margin-right: 0;
+  margin-left: var(--space-6);
+}
+
+[dir="rtl"] .topbar-actions {
+  margin-left: 0;
+  margin-right: var(--space-4);
+}
+
+[dir="rtl"] .topbar-search-icon {
+  left: auto;
+  right: 10px;
+}
+
+[dir="rtl"] .topbar-search-input {
+  padding: 0 var(--space-8);
+}
+
+[dir="rtl"] .topbar-search-clear {
+  right: auto;
+  left: 4px;
+}
+
+[dir="rtl"] .notification-panel,
+[dir="rtl"] .topbar-menu-panel {
+  right: auto;
+  left: 0;
+}
+
+[dir="rtl"] .notification-item[data-unread="true"] {
+  padding-left: var(--space-3);
+  padding-right: calc(var(--space-3) + 10px);
+}
+
+[dir="rtl"] .notification-item[data-unread="true"]::before {
+  left: auto;
+  right: 2px;
+}
+
+[dir="rtl"] .settings-flash {
+  border-left: 1px solid var(--color-border);
+  border-right: 3px solid var(--color-success);
+}
+
+[dir="rtl"] .settings-flash-warning {
+  border-right-color: var(--color-warning);
+}
+
+[dir="rtl"] .media-card-play {
+  right: auto;
+  left: var(--space-2);
+}
+
+[dir="rtl"] .media-card-select-indicator {
+  left: auto;
+  right: var(--space-1);
+}
+
+[dir="rtl"] .media-card-badges {
+  right: auto;
+  left: var(--space-1);
+}
+
+[dir="rtl"] .section-row-track {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+[dir="rtl"] .media-detail-tab {
+  transform: none;
+}
+
+[dir="rtl"] .imported-root-preview-list {
+  padding-left: 0;
+  padding-right: var(--space-4);
+}
+
+[dir="rtl"] .theme-preview-sidebar {
+  border-right: none;
+  border-left: 1px solid var(--color-border);
+}
+
+[dir="rtl"] .theme-preview-line.short {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+[dir="rtl"] .theme-preview-topbar {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .toast,
+[dir="rtl"] .notification-toast {
+  text-align: right;
+}
+
+[dir="rtl"] input,
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+  text-align: right;
+}
+
+[dir="rtl"] input[type="color"],
+[dir="rtl"] input[type="checkbox"],
+[dir="rtl"] input[type="radio"],
+[dir="rtl"] input[type="range"] {
+  text-align: initial;
+}
+
+[dir="rtl"] code,
+[dir="rtl"] pre,
+[dir="rtl"] .mono {
+  direction: ltr;
+  text-align: left;
+}
+
+[dir="rtl"] .library-table th,
+[dir="rtl"] .library-table td {
+  text-align: right;
+}
+
+[dir="rtl"] .home-spotlight-title,
+[dir="rtl"] .home-welcome-title,
+[dir="rtl"] .topbar-title,
+[dir="rtl"] .view-heading,
+[dir="rtl"] .media-detail-title-row,
+[dir="rtl"] .media-card-poster-fallback,
+[dir="rtl"] .home-spotlight-folio-monogram,
+[dir="rtl"] .media-detail-folio-monogram {
+  font-family: "Vazirmatn", "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  letter-spacing: 0;
+}
+
+[dir="rtl"] .section-row-more svg,
+[dir="rtl"] .home-spotlight-graph-link svg:last-child,
+[dir="rtl"] .home-spotlight-pager svg,
+[dir="rtl"] .media-detail-back svg {
+  transform: scaleX(-1);
+}

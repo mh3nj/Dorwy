@@ -1,0 +1,12 @@
+{
+  "id": "com.dorwy.examples.hello-world",
+  "name": "Hello World",
+  "version": "1.0.0",
+  "description": "A minimal, working example of Dorwy's plugin runtime. Leaves a timeline note the first time each newly-imported media item is scanned, and keeps a running count of how many times it has run in its own plugin data. Read main.py — it's the whole thing, and doubles as the reference for the request/response contract documented in backend/dorwy/plugins/runtime.py.",
+  "author": "Dorwy",
+  "sdk_version": "1.0",
+  "capabilities": ["timeline_event"],
+  "permissions": ["create_timeline_events"],
+  "subscribes_to": ["media_imported"],
+  "entry_point": "main.py"
+}

@@ -1,0 +1,26 @@
+# Dorwy backend — Python dependencies
+#
+# Requires Python 3.11+ (uses `X | None` union syntax).
+#
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Everything else (sqlite3, json, pathlib, dataclasses, re) is standard
+# library on purpose — Part 2 asks for "zero configuration" and a
+# database that "automatically initializes itself on first launch",
+# and pulling in a dependency for that would work against the goal.
+# Pillow is the one real exception: Part 6's THUMBNAIL ENGINE needs
+# actual image resizing, which the standard library doesn't do.
+
+Pillow>=10.0
+
+# Reading embedded audio cover art (ID3 APIC, FLAC pictures, M4A covr)
+# at import time — music thumbnails without any sidecar files.
+mutagen>=1.47
+
+# Sending purged media files to the OS Recycle Bin instead of hard-deleting
+# them (Trash → "Delete forever" → "Files too").
+Send2Trash>=1.8
+
+# Anticipated, NOT yet added (see docs/ARCHITECTURE.md for scope):
+#   watchdog        - live filesystem watching instead of manual re-scan (Part 5)

@@ -1,0 +1,19 @@
+[package]
+name = "dorwy"
+version = "0.1.0"
+description = "A private, offline-first personal media archive"
+edition = "2021"
+rust-version = "1.77.2"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset", "tray-icon"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Keep this crate to a small, easy-to-audit dependency set. Everything
+# that isn't "talk to the OS window / spawn the Python backend" lives
+# in Python (backend/) or TypeScript (src/), per Part 2's modular
+# architecture — the Rust shell is deliberately thin.

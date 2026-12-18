@@ -1,0 +1,47 @@
+{
+  "id": "dorwy-dark",
+  "name": "Dorwy Dark",
+  "isBuiltin": true,
+  "description": "The default dark theme, built directly from Dorwy's brand mark.",
+  "colors": {
+    "accent": "#3b82f6",
+    "accentStrong": "#60a5fa",
+    "accentContrast": "#ffffff",
+    "bg": "#0f172a",
+    "bgSidebar": "#10192c",
+    "bgElevated": "#182339",
+    "bgHover": "#1c2942",
+    "border": "#1e293b",
+    "borderStrong": "#2a3b56",
+    "textPrimary": "#e2e8f0",
+    "textSecondary": "#94a3b8",
+    "textTertiary": "#64748b",
+    "success": "#22c55e",
+    "warning": "#f59e0b",
+    "danger": "#f87171",
+    "favorite": "#fb7185"
+  },
+  "fonts": {
+    "ui": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+    "mono": "ui-monospace, 'SF Mono', 'Cascadia Code', 'Roboto Mono', Consolas, monospace"
+  },
+  "spacing": {
+    "unit": 4,
+    "scale": [4, 8, 12, 16, 20, 24, 32, 40, 48]
+  },
+  "borderRadius": {
+    "sm": 6,
+    "md": 8,
+    "lg": 12,
+    "full": 999
+  },
+  "shadows": {
+    "sm": "0 1px 2px rgb(0 0 0 / 30%)",
+    "md": "0 8px 28px rgb(0 0 0 / 45%)"
+  },
+  "animations": {
+    "fast": "120ms ease",
+    "base": "180ms ease"
+  },
+  "customCssVariables": {}
+}
