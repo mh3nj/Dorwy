@@ -240,5 +240,10 @@ export const FA_COMPONENTS_B: Record<string, string> = {
   "e.g. Reading, Focus, Browsing": "مثلاً خواندن، تمرکز، مرور",
   "Sidebar open": "نوار کناری باز",
   "Sidebar collapsed": "نوار کناری جمع‌شده",
+  "Drag sidebar edge to resize": "برای تغییر اندازه، لبه نوار کناری را بکشید",
+  "Home charts": "نمودارهای خانه",
+  "Media by type": "رسانه بر اساس نوع",
+  "Media type distribution": "توزیع انواع رسانه",
+  "No media types yet": "هنوز نوع رسانه‌ای وجود ندارد",
   "Save workspace": "ذخیرهٔ میزکار",
 };

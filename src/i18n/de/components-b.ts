@@ -227,5 +227,10 @@ export const DE_COMPONENTS_B: Record<string, string> = {
   "e.g. Reading, Focus, Browsing": "z. B. Lesen, Fokus, Stöbern",
   "Sidebar open": "Seitenleiste offen",
   "Sidebar collapsed": "Seitenleiste eingeklappt",
+  "Drag sidebar edge to resize": "Zum Ändern der Größe den Rand der Seitenleiste ziehen",
+  "Home charts": "Startseiten-Diagramme",
+  "Media by type": "Medien nach Typ",
+  "Media type distribution": "Verteilung der Medientypen",
+  "No media types yet": "Noch keine Medientypen vorhanden",
   "Save workspace": "Arbeitsbereich speichern",
 };

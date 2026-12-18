@@ -227,5 +227,10 @@ export const AR_COMPONENTS_B: Record<string, string> = {
   "e.g. Reading, Focus, Browsing": "مثال: قراءة، تركيز، تصفح",
   "Sidebar open": "الشريط الجانبي مفتوح",
   "Sidebar collapsed": "الشريط الجانبي مطوي",
+  "Drag sidebar edge to resize": "اسحب حافة الشريط الجانبي لتغيير حجمه",
+  "Home charts": "مخططات الصفحة الرئيسية",
+  "Media by type": "الوسائط حسب النوع",
+  "Media type distribution": "توزيع أنواع الوسائط",
+  "No media types yet": "لا توجد أنواع وسائط بعد",
   "Save workspace": "حفظ مساحة العمل",
 };

@@ -610,6 +610,13 @@ export const FA_VIEWS_B: Record<string, string> = {
   "Includes the complete 17-family, 34-variant Mh3nj palette collection adapted directly from VS Code tokens, plus full 7-language RTL and LTR typography.":
     "شامل مجموعه کامل ۱۷ خانواده و ۳۴ گونه رنگ Mh3nj برگرفته مستقیم از توکن‌های VS Code، به‌همراه تایپوگرافی کامل ۷ زبان راست‌به‌چپ و چپ‌به‌چپ.",
   "Browse Mh3nj Themes": "مرور پوسته‌های Mh3nj",
+  "Developed by Mohsen Jafari (mh3n.com) from Dahgan (dahgan.com), with help of Parsegan (parsegan.com).":
+    "ساختهٔ محسن جعفری (mh3n.com) از دهگان (dahgan.com)، با همکاری پارسگان (parsegan.com).",
+  "Source & Feedback": "منبع و بازخورد",
+  "Latest version of Dorwy: https://github.com/mh3nj/dorwy (desktop).":
+    "آخرین نسخه Dorwy: https://github.com/mh3nj/dorwy (رایانه).",
+  "If you have any issues or suggestions, report via report@mh3n.com or send via GitHub issues.":
+    "اگر مشکل یا پیشنهادی دارید، به report@mh3n.com ایمیل بزنید یا از بخش Issues گیت‌هاب استفاده کنید.",
 
   // -------------------------------------------------------------------
   // Semantic Search, Watcher Sync, Enrichment & Encrypted Snapshots

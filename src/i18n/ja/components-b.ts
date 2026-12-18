@@ -227,5 +227,10 @@ export const JA_COMPONENTS_B: Record<string, string> = {
   "e.g. Reading, Focus, Browsing": "例: 読書、集中、閲覧",
   "Sidebar open": "サイドバー展開",
   "Sidebar collapsed": "サイドバー収納",
+  "Drag sidebar edge to resize": "サイズを変更するにはサイドバーの端をドラッグ",
+  "Home charts": "ホームのグラフ",
+  "Media by type": "種類別メディア",
+  "Media type distribution": "メディア種別の分布",
+  "No media types yet": "メディア種別はまだありません",
   "Save workspace": "ワークスペースを保存",
 };

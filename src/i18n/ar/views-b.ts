@@ -574,6 +574,13 @@ export const AR_VIEWS_B: Record<string, string> = {
   "Includes the complete 17-family, 34-variant Mh3nj palette collection adapted directly from VS Code tokens, plus full 7-language RTL and LTR typography.":
     "يشمل المجموعة الكاملة المكونة من 17 عائلة و34 سمة من ألوان Mh3nj المقتبسة مباشرة من رموز VS Code، مع دعم طباعي كامل لـ 7 لغات باتجاهي RTL وLTR.",
   "Browse Mh3nj Themes": "استعراض سمات Mh3nj",
+  "Developed by Mohsen Jafari (mh3n.com) from Dahgan (dahgan.com), with help of Parsegan (parsegan.com).":
+    "طوّره محسن جعفري (mh3n.com) من دهقان (dahgan.com)، بمساعدة بارسكان (parsegan.com).",
+  "Source & Feedback": "المصدر والملاحظات",
+  "Latest version of Dorwy: https://github.com/mh3nj/dorwy (desktop).":
+    "أحدث إصدار من Dorwy: https://github.com/mh3nj/dorwy (سطح المكتب).",
+  "If you have any issues or suggestions, report via report@mh3n.com or send via GitHub issues.":
+    "إذا واجهت مشكلة أو لديك اقتراح، راسل report@mh3n.com أو أرسل ملاحظاتك عبر مشكلات GitHub.",
 
   // Semantic Search, Watcher Sync, Enrichment & Encrypted Snapshots
   "All matching fields are locked ({count} skipped).":

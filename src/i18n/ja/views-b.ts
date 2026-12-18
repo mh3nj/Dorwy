@@ -574,6 +574,13 @@ export const JA_VIEWS_B: Record<string, string> = {
   "Includes the complete 17-family, 34-variant Mh3nj palette collection adapted directly from VS Code tokens, plus full 7-language RTL and LTR typography.":
     "VS Code トークンから直接変換された 17 系統 34 種の Mh3nj カラーパレットと、7 言語対応 RTL/LTR タイポグラフィを収録しています。",
   "Browse Mh3nj Themes": "Mh3nj テーマを見る",
+  "Developed by Mohsen Jafari (mh3n.com) from Dahgan (dahgan.com), with help of Parsegan (parsegan.com).":
+    "Dahgan (dahgan.com) の Mohsen Jafari (mh3n.com) が開発し、Parsegan (parsegan.com) の協力を受けています。",
+  "Source & Feedback": "ソースとフィードバック",
+  "Latest version of Dorwy: https://github.com/mh3nj/dorwy (desktop).":
+    "Dorwy の最新バージョン: https://github.com/mh3nj/dorwy (デスクトップ)。",
+  "If you have any issues or suggestions, report via report@mh3n.com or send via GitHub issues.":
+    "問題や提案がある場合は report@mh3n.com にメールするか、GitHub Issues からお知らせください。",
 
   // Semantic Search, Watcher Sync, Enrichment & Encrypted Snapshots
   "All matching fields are locked ({count} skipped).":

@@ -227,5 +227,10 @@ export const ZH_COMPONENTS_B: Record<string, string> = {
   "e.g. Reading, Focus, Browsing": "例如：阅读、专注、浏览",
   "Sidebar open": "侧边栏展开",
   "Sidebar collapsed": "侧边栏收起",
+  "Drag sidebar edge to resize": "拖动侧边栏边缘以调整大小",
+  "Home charts": "首页图表",
+  "Media by type": "按类型分类的媒体",
+  "Media type distribution": "媒体类型分布",
+  "No media types yet": "暂无媒体类型",
   "Save workspace": "保存工作区",
 };
