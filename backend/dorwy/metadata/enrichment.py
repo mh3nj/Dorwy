@@ -164,7 +164,7 @@ def _lookup_open_archive(media: dict) -> dict | None:
     """Best-effort opt-in lookup against public Open Library / TVMaze APIs."""
     title = media["title"]
     mtype = media["media_type"]
-    headers = {"User-Agent": "DorwyMediaArchive/0.1.0 (https://dorwy.app)"}
+    headers = {"User-Agent": "DorwyMediaArchive/1.0.0 (https://dorwy.app)"}
 
     try:
         if mtype in {"tv_series", "anime", "animation", "mini_series"}:

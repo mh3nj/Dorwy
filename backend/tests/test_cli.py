@@ -1014,7 +1014,7 @@ class TestCliContract(unittest.TestCase):
 
         snapshot = run_cli({"command": "generate_diagnostic_snapshot", "args": {}, "db_path": self.db_path})
         self.assertTrue(snapshot["ok"], snapshot)
-        self.assertEqual(snapshot["data"]["application_version"], "0.1.0")
+        self.assertEqual(snapshot["data"]["application_version"], "1.0.0")
 
         # Safe Mode: enable it, confirm a job creation is refused, disable it again.
         enabled = run_cli({"command": "enable_safe_mode", "args": {}, "db_path": self.db_path})
@@ -1040,7 +1040,7 @@ class TestCliContract(unittest.TestCase):
 
         version_info = run_cli({"command": "get_version_info", "args": {}, "db_path": self.db_path})
         self.assertTrue(version_info["ok"], version_info)
-        self.assertEqual(version_info["data"]["application_version"], "0.1.0")
+        self.assertEqual(version_info["data"]["application_version"], "1.0.0")
 
         preview = run_cli({"command": "preview_migration", "args": {}, "db_path": self.db_path})
         self.assertTrue(preview["ok"], preview)
@@ -1077,7 +1077,7 @@ class TestCliContract(unittest.TestCase):
             self.assertTrue(exported["ok"], exported)
             with open(package_path) as f:
                 package = json.load(f)
-            self.assertEqual(package["dorwy_version"], "0.1.0")
+            self.assertEqual(package["dorwy_version"], "1.0.0")
             self.assertIn("schema_version", package)
 
 
