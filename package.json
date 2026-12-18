@@ -1,7 +1,7 @@
 {
   "name": "dorwy",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "description": "A private, offline-first personal media archive",
   "scripts": {
