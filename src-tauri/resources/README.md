@@ -18,6 +18,11 @@ hand-edited source:
   Rust shell in packaged builds through that launcher; development
   builds keep using the system `python3`.
 
+  Linux release builds create an x86_64 CPython 3.11 runtime from the
+  checksum-pinned python-build-standalone archive using
+  `scripts/prepare_linux_python.py`, then install the backend requirements
+  and generate the same launcher.
+
 Everything here lands inside the installed app's `resources/`
 directory, next to the backend, exactly as mapped in the `resources`
 section of `src-tauri/tauri.conf.json`.
