@@ -51,12 +51,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-latest
-            target: universal-apple-darwin
           - os: windows-latest
             target: x86_64-pc-windows-msvc
-          - os: ubuntu-22.04
-            target: x86_64-unknown-linux-gnu
 
     runs-on: ${{ matrix.os }}
     permissions:
@@ -91,6 +87,11 @@ jobs:
 
       - name: Sync bundled Python backend resources
         run: python scripts/sync_bundle.py
+
+      - name: Prepare bundled Windows Python runtime
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./scripts/prepare_windows_python.ps1
 
       - name: Build Tauri bundles
         uses: tauri-apps/tauri-action@v0
