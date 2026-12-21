@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="qbasic">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Dorwy is a private, offline-first media archive and knowledge engine for your desktop.">
@@ -7,9 +7,9 @@
 <link rel="icon" type="image/png" href="logo.png">
 <title>Dorwy — Your media. Your place.</title>
 <style>
-:root{font-family:"Cascadia Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace;font-synthesis:none;text-rendering:optimizeLegibility;--ease:cubic-bezier(.2,.8,.2,1)}
-:root[data-theme=qbasic]{--bg:#0000aa;--panel:#000080;--panel2:#000066;--ink:#fff;--muted:#c5d9ff;--line:#55aaaa;--accent:#ffff55;--accentInk:#000066;--shadow:8px 8px 0 #000066}
-:root[data-theme=light]{--bg:#fff;--panel:#eef4ff;--panel2:#dce9ff;--ink:#000066;--muted:#344c70;--line:#7b9ac4;--accent:#0000aa;--accentInk:#fff;--shadow:8px 8px 0 #cfddf2}
+:root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-synthesis:none;text-rendering:optimizeLegibility;--ease:cubic-bezier(.2,.8,.2,1)}
+:root[data-theme=dark]{--bg:#172725;--panel:#213a37;--panel2:#1c322f;--ink:#edf2ed;--muted:#a9bab5;--line:#38514d;--accent:#ed8d7b;--accentInk:#251a18;--shadow:0 18px 48px #07151266}
+:root[data-theme=light]{--bg:#f4f4ef;--panel:#fff;--panel2:#e9ede8;--ink:#243633;--muted:#667873;--line:#d4ddd7;--accent:#bb5948;--accentInk:#fff;--shadow:0 18px 48px #2436331a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);transition:background .3s,color .3s;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
 .wrap{max-width:1220px;margin:auto;padding:0 42px}.nav{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
 .brand{font-size:20px;font-weight:700;letter-spacing:-.07em;display:flex;align-items:center;gap:11px}.sigil{width:26px;height:26px;border:1.5px solid var(--accent);border-radius:8px 8px 8px 2px;transform:rotate(-12deg);position:relative}.sigil:before{content:"";position:absolute;inset:5px;border:1px solid var(--accent);border-radius:50%}.sigil:after{content:"";position:absolute;width:4px;height:4px;border-radius:50%;background:var(--accent);top:9px;left:9px}
@@ -31,31 +31,30 @@ h1{font-size:clamp(58px,7vw,91px);line-height:.91;letter-spacing:-.085em;font-we
 .index{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;margin-top:5px;font:9px "DM Mono",monospace;color:var(--muted);letter-spacing:.07em;text-transform:uppercase}.index strong{color:var(--ink);font-weight:500}
 .details{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:0;border-bottom:1px solid var(--line);margin-top:45px}.detail{padding:22px 24px 26px 0;border-right:1px solid var(--line)}.detail+ .detail{padding-left:24px}.detail:last-child{border:0}.num{font:9px "DM Mono",monospace;color:var(--accent)}.detail h2{font-size:16px;letter-spacing:-.04em;margin:16px 0 8px}.detail p{font-size:11px;line-height:1.65;color:var(--muted);margin:0;max-width:250px}
 .foot{padding:22px 0 30px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font:9px "DM Mono",monospace;letter-spacing:.04em}
-[dir=rtl]{font-family:"Vazirmatn","DM Sans",sans-serif}[dir=rtl] h1{letter-spacing:-.05em;line-height:1.16}[dir=rtl] .kicker{letter-spacing:0}[dir=rtl] .kicker:before{display:none}[dir=rtl] .kicker:after{content:"";width:22px;height:1px;background:var(--accent)}[dir=rtl] .detail p,[dir=rtl] .desc{line-height:1.9}
+[dir=rtl]{font-family:system-ui,sans-serif}[dir=rtl] h1{letter-spacing:-.05em;line-height:1.16}[dir=rtl] .kicker{letter-spacing:0}[dir=rtl] .kicker:before{display:none}[dir=rtl] .kicker:after{content:"";width:22px;height:1px;background:var(--accent)}[dir=rtl] .detail p,[dir=rtl] .desc{line-height:1.9}
 @media(max-width:850px){.wrap{padding:0 25px}.hero{grid-template-columns:1fr;gap:25px;padding:58px 0 48px}.copy{max-width:650px}.stage{padding:10px 12px 24px 4px;max-width:700px;width:100%;margin:auto}.app{transform:rotate(-.7deg)}.details{margin-top:35px}}
 @media(max-width:560px){.wrap{padding:0 18px}.nav{height:68px}.brand{font-size:18px}.pill{padding:7px 8px;font-size:10px}.navright{gap:5px}.hero{padding-top:43px;gap:23px}h1{font-size:clamp(55px,14vw,76px);margin:22px 0 18px}.desc{font-size:14px}.app{grid-template-columns:82px 1fr;min-height:300px}.appside{padding:13px 8px}.mini-brand{font-size:10px;margin-bottom:20px}.side-item{font-size:8px;padding:6px 3px}.appmain{padding:15px 11px}.media-grid{gap:6px}.cover .name{font-size:7px;left:5px;bottom:6px}.cover .year{font-size:6px}.apphead strong{font-size:11px}.search{width:76px;font-size:7px}.float-note{right:-2px;bottom:0;font-size:8px;padding:9px}.index{font-size:8px;gap:10px}.details{grid-template-columns:1fr;margin-top:28px}.detail,.detail+.detail{padding:16px 0;border-right:0;border-bottom:1px solid var(--line)}.detail h2{margin:9px 0 5px}.detail p{max-width:none}.foot{font-size:8px;flex-direction:column;gap:7px}}
 @media(max-width:360px){.wrap{padding:0 14px}.navright{gap:3px}.pill{padding:6px 6px;font-size:9px}.brand{gap:8px}.hero{padding-top:35px}h1{font-size:51px}.app{grid-template-columns:70px 1fr}.appside{padding:11px 6px}.appmain{padding:12px 8px}.side-item{font-size:7px;gap:4px}.media-grid{gap:4px}.cover .name{font-size:6px}.apphead strong{font-size:10px}.search{width:68px;padding:5px}.float-note{font-size:7px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
-/* QBASIC-inspired blue screen; the light palette inverts the same colors. */
-:root[data-theme=qbasic] .nav,:root[data-theme=qbasic] .index,:root[data-theme=qbasic] .details,:root[data-theme=qbasic] .detail{border-color:var(--line)}
-.brand{letter-spacing:.02em}
+/* Soft, warm surfaces echo Dorwy's archive UI and artwork. */
+.brand{letter-spacing:-.07em}
 .brand img{width:28px;height:28px;object-fit:contain;image-rendering:auto}
 .sigil{display:none}
 .nav{border-color:var(--line)}
-h1{letter-spacing:-.06em}
-.cta{border:2px solid var(--accent);border-radius:0;box-shadow:3px 3px 0 var(--line)}
-.pill,.textlink{border-radius:0}
+h1{letter-spacing:-.085em}
+.cta{border-radius:6px;box-shadow:0 5px 16px color-mix(in srgb,var(--accent) 24%,transparent)}
+.pill{border-radius:999px}
 .stage{padding:14px 0 26px 12px}
-.stage:before{inset:0;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 15%,transparent),transparent 65%)}
-.hero-shot{display:block;width:100%;height:auto;border:2px solid var(--line);box-shadow:var(--shadow);position:relative}
+.stage:before{inset:0;background:radial-gradient(ellipse at 60% 48%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 66%)}
+.hero-shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);position:relative}
 .shot-caption{font-size:10px;line-height:1.6;color:var(--muted);margin:14px 0 0}
 .screenshots{padding:46px 0 8px;border-bottom:1px solid var(--line)}
 .screenshots-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}
 .screenshots h2{font-size:clamp(22px,3vw,34px);letter-spacing:-.06em;margin:8px 0 0}
 .screenshots-head p{font-size:11px;line-height:1.6;color:var(--muted);max-width:360px;margin:0}
 .shot-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.shot-card{min-width:0;margin:0}
-.shot-card img{display:block;width:100%;height:auto;border:2px solid var(--line);box-shadow:var(--shadow)}
+.shot-card{min-width:0;margin:0;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.shot-card img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
 .shot-card figcaption{font-size:10px;line-height:1.6;color:var(--muted);padding:11px 0 20px}
 .shot-card strong{color:var(--ink);font-weight:500}
 .detail{border-color:var(--line)}
@@ -106,5 +105,5 @@ fa:{kicker:"خانه‌ای برای رسانه‌هایت",title:'آنچه را
 };
 function setLang(lang){document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";document.querySelectorAll("[data-t]").forEach(el=>{let v=translations[lang][el.dataset.t];if(v!==undefined)el.innerHTML=v});document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang))}
 document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
-document.getElementById("theme").addEventListener("click",()=>{let r=document.documentElement,b=document.getElementById("theme");r.dataset.theme=r.dataset.theme==="qbasic"?"light":"qbasic";let next=r.dataset.theme==="qbasic"?"light":"QBasic";b.setAttribute("aria-label",`Switch to ${next} theme`);b.title=`Switch to ${next} theme`});
+document.getElementById("theme").addEventListener("click",()=>{let r=document.documentElement,b=document.getElementById("theme");r.dataset.theme=r.dataset.theme==="dark"?"light":"dark";let next=r.dataset.theme==="dark"?"light":"dark";b.setAttribute("aria-label",`Switch to ${next} theme`);b.title=`Switch to ${next} theme`});
 </script></body></html>
